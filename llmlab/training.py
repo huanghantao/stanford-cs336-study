@@ -1,6 +1,6 @@
 """Week 8 · 训练：交叉熵、AdamW 与训练循环的零件（战场版）。
 
-按 learning-guide/week8 的指示实现。Week 9 会把这些零件组装起来真训练。
+按 learning-guide/week08 的指示实现。Week 9 会把这些零件组装起来真训练。
 """
 
 import math

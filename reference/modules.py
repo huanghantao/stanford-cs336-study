@@ -1,6 +1,6 @@
 """Week 5 · Transformer 部件（上）：线性层、嵌入、归一化、前馈网络（参考答案）。
 
-每个类都和 learning-guide/week5 的一节对应。所有部件都不用 bias（现代 LLM 惯例）。
+每个类都和 learning-guide/week05 的一节对应。所有部件都不用 bias（现代 LLM 惯例）。
 """
 
 import math

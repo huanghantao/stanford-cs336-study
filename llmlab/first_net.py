@@ -1,6 +1,6 @@
 """Week 2 · 第一个 PyTorch 神经网络：nn.Module 与训练循环（战场版：函数体待你实现）。
 
-按 learning-guide/week2 的指示实现。随时对照 matrix-intuition Week 8 的 numpy 版：
+按 learning-guide/week02 的指示实现。随时对照 matrix-intuition Week 8 的 numpy 版：
 那里你手算梯度，这里 backward() 帮你算；那里你手写 sgd_step，这里 optimizer.step()。
 """
 

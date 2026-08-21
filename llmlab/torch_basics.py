@@ -1,6 +1,6 @@
 """Week 1 · PyTorch 启蒙：从 numpy 到会"自己求导"的张量（战场版：函数体待你实现）。
 
-按 learning-guide/week1 的指示实现每个函数。提示都在 docstring 里。
+按 learning-guide/week01 的指示实现每个函数。提示都在 docstring 里。
 """
 
 import torch

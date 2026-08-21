@@ -1,6 +1,6 @@
 """Week 5 · Transformer 部件（上）：线性层、嵌入、归一化、前馈网络（战场版）。
 
-按 learning-guide/week5 的指示实现。所有部件都不用 bias（现代 LLM 惯例）。
+按 learning-guide/week05 的指示实现。所有部件都不用 bias（现代 LLM 惯例）。
 """
 
 import math

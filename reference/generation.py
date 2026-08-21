@@ -1,6 +1,6 @@
 """Week 9 · 生成与评估：让模型开口说话（参考答案）。
 
-对应 learning-guide/week9。自回归生成循环：
+对应 learning-guide/week09。自回归生成循环：
     把 prompt 喂给模型 → 取最后一个位置的 logits → 加温度/top-p → 采样 → 接在后面 → 重复
 """
 

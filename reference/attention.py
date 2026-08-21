@@ -1,6 +1,6 @@
 """Week 6 · Transformer 部件（下）：softmax、注意力、RoPE（参考答案）。
 
-对应 learning-guide/week6。matrix-intuition Week 6 你写过玩具版，
+对应 learning-guide/week06。matrix-intuition Week 6 你写过玩具版，
 这一周把它升级成工业规格：数值稳定的 softmax、带 mask 的注意力、多维多频率的 RoPE。
 """
 

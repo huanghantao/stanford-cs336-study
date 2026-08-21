@@ -1,6 +1,6 @@
 """Week 1 · PyTorch 启蒙：从 numpy 到会"自己求导"的张量（参考答案）。
 
-本模块的每个函数都对应 learning-guide/week1 的一节。
+本模块的每个函数都对应 learning-guide/week01 的一节。
 读法建议：先自己写 llmlab/torch_basics.py，再来对照。
 """
 

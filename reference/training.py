@@ -1,6 +1,6 @@
 """Week 8 · 训练：交叉熵、AdamW 与训练循环的零件（参考答案）。
 
-对应 learning-guide/week8。这一周把"训练一个语言模型"拆成可测试的小零件，
+对应 learning-guide/week08。这一周把"训练一个语言模型"拆成可测试的小零件，
 Week 9 再把它们组装起来在 TinyStories 上真训练。
 """
 

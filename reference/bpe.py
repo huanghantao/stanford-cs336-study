@@ -1,6 +1,6 @@
 """Week 3-4 · BPE 分词器：从字节到词表（参考答案）。
 
-对应 learning-guide/week3（原理）与 week4（实现）。
+对应 learning-guide/week03（原理）与 week4（实现）。
 整体 pipeline：
     文本 → UTF-8 字节 → 初始 256 词表 → 反复合并最常见相邻对 → 词表 + 合并规则
     编码：预分词 → 每个词内按合并规则（rank 小的先合）→ id 序列
