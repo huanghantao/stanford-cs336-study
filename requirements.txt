@@ -1,0 +1,4 @@
+# Mac 本地：只需要画图依赖（代码测试在 GPU 服务器上跑，见 README）
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8.0

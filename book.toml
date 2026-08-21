@@ -1,0 +1,10 @@
+[book]
+title = "从零造一个大语言模型：CS336 动手教程"
+language = "zh-CN"
+src = "."
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+smart-punctuation = true
+playground = { runnable = false }
