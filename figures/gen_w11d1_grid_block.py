@@ -26,13 +26,13 @@ arrow(ax, (3.5, 6.0), (5.15, 6.0), color="#555555", lw=2.0, label="kernel 启动
       label_offset=(0, 0.45), fontsize=10)
 
 # ---- 2×2 Block，每个 Block 4×4 线程 ----
-block_centers = [(7.2, 6.45), (12.2, 6.45), (7.2, 2.75), (12.2, 2.75)]
-bw, bh = 3.6, 3.2
+block_centers = [(7.2, 6.35), (12.2, 6.35), (7.2, 2.55), (12.2, 2.55)]
+bw, bh = 3.6, 3.0
 for idx, (cx, cy) in enumerate(block_centers):
     ax.add_patch(FancyBboxPatch((cx - bw/2, cy - bh/2), bw, bh,
                                 boxstyle="round,pad=0.05,rounding_size=0.1",
                                 fc="white", ec=C_GREEN, lw=1.8, zorder=3))
-    ax.text(cx, cy + bh/2 + 0.22, f"Block {idx}", ha="center", va="bottom",
+    ax.text(cx, cy + bh/2 + 0.15, f"Block {idx}", ha="center", va="bottom",
             fontsize=10, fontweight="bold", color=C_GREEN, zorder=4)
     # 4×4 线程小格
     tn = 4
@@ -43,11 +43,8 @@ for idx, (cx, cy) in enumerate(block_centers):
             ax.add_patch(Rectangle((gx0 + c*tw + 0.02, gy0 + r*th + 0.02),
                                    tw - 0.04, th - 0.04,
                                    fc="#e2f3e2", ec="#8fc98f", lw=0.8, zorder=4))
-ax.text(13.75, 1.25, "小格 = 一个线程", ha="right", va="center", fontsize=9.5,
-        color=C_GRAY)
-
 # 底部说明
-ax.text(7.5, 0.45, "每个 Block 跑在一个 SM 上；Block 内线程共享 SRAM（shared memory），可同步协作",
+ax.text(7.5, 0.45, "每个 Block 跑在一个 SM 上；Block 内每个小格是一个线程，线程共享 SRAM（shared memory），可同步协作",
         ha="center", va="center", fontsize=10.5, color="#333333",
         bbox=dict(boxstyle="round,pad=0.35", fc="#fffbe8", ec="#e0d9a8", alpha=0.95),
         zorder=5)

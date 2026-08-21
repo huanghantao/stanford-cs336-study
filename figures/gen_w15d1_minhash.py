@@ -52,11 +52,14 @@ for v, name in [(0.0, "0"), (1.0, "1")]:
 ax.text((x0 + x1) / 2, ly - 0.62, "h(x) ∈ [0, 1]（均匀随机）", fontsize=9.5,
         ha="center", va="top", color=C_GRAY)
 
-# 每个元素的哈希点
-for e, (color, h) in ELEMS.items():
+# 每个元素的哈希点（按哈希值排序，标签高低交错避免互相遮挡）
+order = sorted(ELEMS, key=lambda e: ELEMS[e][1])
+for rank, e in enumerate(order):
+    color, h = ELEMS[e]
     xv = x0 + h * (x1 - x0)
     ax.scatter([xv], [ly], s=110, color=color, ec="#555555", lw=1.0, zorder=5)
-    ax.text(xv, ly + 0.24, e, fontsize=9.5, ha="center", va="bottom", zorder=6,
+    dy = 0.55 if (e == "e4" or rank % 2 == 1) else 0.26
+    ax.text(xv, ly + dy, e, fontsize=9.5, ha="center", va="bottom", zorder=6,
             bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85))
 
 # 最小哈希相撞：e4 是两个集合的最小值

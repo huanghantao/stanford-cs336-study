@@ -13,10 +13,10 @@ rows = [
     (["lowest"], "合并 (low, est)", "lowest"),
 ]
 
-fig, ax = blank_ax(figsize=(8.5, 7), xlim=(0, 10), ylim=(0, 9.8))
+fig, ax = blank_ax(figsize=(8.5, 7.4), xlim=(0, 10), ylim=(0, 10.4))
 
 ROW_H = 1.55
-y_top = 8.6
+y_top = 9.3
 CHAR_W = 0.52
 x0 = 0.9
 
@@ -45,7 +45,7 @@ for i, (tokens, merge_label, new_tok) in enumerate(rows):
                           alpha=0.9))
 
 # 说明
-ax.text(5.6, 0.55, "每一步把词表里选中的一对相邻 token 合并成一个新 token（橙框）",
+ax.text(5.0, 0.4, "每一步把词表里选中的一对相邻 token 合并成一个新 token（橙框）",
         ha="center", fontsize=11, color="#555555")
 
 fig.suptitle("BPE 合并过程：单词 “lowest” 的编码", fontsize=14)

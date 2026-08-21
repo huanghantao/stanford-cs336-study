@@ -262,7 +262,7 @@ README.md 要求：本周定位、目录表、"学完你会得到什么"、常�
 |---|---|
 | 01-预训练vs微调.md | 补全机器 vs 助手；指令数据的形态（prompt/response 对）；为什么接着训就会"学坏格式"——需要 mask |
 | 02-指令数据与loss-mask.md | loss mask：prompt 部分不算损失（-100 约定）；图 w16d1_loss_mask.png；tokenize_prompt_and_output/sft_collate 实现 |
-| 03-动手实战-SFT小模型.md | masked_cross_entropy 实现；用 Week 9 的 checkpoint 造一个小 SFT 实验（给数据格式与脚本片段）；跑 `bash scripts/gpu_pytest.sh w16` |
+| 03-动手实战-SFT小模型.md | masked_cross_entropy 实现；**scripts/sft_example.py 逐段走读**（加法问答：预训练→SFT→回答损失 5.8→0.01，已在 GPU 验证）；跑 `bash scripts/gpu_pytest.sh w16` |
 | 04-评估与常见坑.md | 自动评估 vs 人工抽查；灾难性遗忘一句话；数据质量>数量（LIMA 一句话） |
 
 ### Week 17：RL 启蒙——奖励、策略与梯度
@@ -280,7 +280,7 @@ README.md 要求：本周定位、目录表、"学完你会得到什么"、常�
 |---|---|
 | 01-GRPO原理-组内相对比较.md | 从 PPO 到 GRPO：用"组内相对好坏"替代 value model；图 w18d1_grpo_flow.png；compute_group_advantages 实现 |
 | 02-GRPO实现.md | sequence_logprobs；clip_surrogate_loss；k3_kl（与 W17 精确 KL 的关系一句话）；grpo_loss 组合；跑 `bash scripts/gpu_pytest.sh w18` |
-| 03-动手实战-让模型更会做题.md | 用本周零件写一个迷你 GRPO 训练循环的伪代码走读（给脚本片段：采样 G 个回答→规则奖励（答案对不对）→组内优势→更新）；讨论观察到的现象 |
+| 03-动手实战-让模型更会做题.md | **scripts/grpo_toy.py 逐行走读**（10 候选回答的可学习分布，GRPO 200 步把 P(答对) 从 0.1 拉到 0.99，已在 GPU 验证）；讨论观察到的现象（KL 约束的作用、组内全错时没信号） |
 | 04-结业总结-回望18周.md | 图 w18d2_course_map.png；A1-A5 全景清单（每周一句话）；下一步路线（读真实代码库 nanoGPT/vLLM/TRL、CS336 官方大作业、更大模型） |
 
 ### 各周 README.md 通用模板

@@ -21,7 +21,7 @@ fig, ax = blank_ax(figsize=(8, 7.5), xlim=(0, 10), ylim=(0, 11))
 ax.text(5, 10.6, "LSH 分桶：把签名矩阵竖切成 band，band 内相同即成候选对",
         fontsize=14, ha="center", weight="bold")
 
-gx0, gy1 = 3.2, 9.4        # 矩阵左上角（y 从高往低画）
+gx0, gy1 = 3.2, 9.85       # 矩阵左上角（y 从高往低画）
 cw, ch = 0.95, 0.62        # 单元格宽 / 高
 
 # 列标题（文档编号）
@@ -61,8 +61,8 @@ ax.annotate("band 1 内两列完全相同\n→ 进入同一个桶，成为候选
             bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=C_RED, alpha=0.95),
             arrowprops=dict(arrowstyle="-|>", color=C_RED, lw=1.5), zorder=8)
 
-ax.text(5, 1.6, "不同 band 各用一套桶：任一 band 撞桶就算候选，再精确比对\n"
-                "→ 相似的文档至少有一个 band 完全相同（高概率）",
+ax.text(5, 1.15, "不同 band 各用一套桶：任一 band 撞桶就算候选，再精确比对\n"
+                 "→ 相似的文档至少有一个 band 完全相同（高概率）",
         fontsize=11, ha="center", color="#333333",
         bbox=dict(boxstyle="round,pad=0.35", fc="#f0f6ff", ec=C_GRAY, alpha=0.95), zorder=8)
 

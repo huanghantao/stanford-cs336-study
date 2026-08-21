@@ -19,7 +19,7 @@ ax.loglog(N, flash_mb / 1000, "-s", color=C_BLUE, lw=2.5, ms=6,
 # N=32k 标注
 gb32k = 4.0 * 32768**2 / 1e9
 ax.annotate("N=32k 时朴素版要 ≈4 GB\n（仅仅一个分数矩阵！）",
-            xy=(32768, gb32k), xytext=(3800, 1.1),
+            xy=(32768, gb32k), xytext=(650, 0.35),
             fontsize=10.5, color=C_RED, fontweight="bold",
             arrowprops=dict(arrowstyle="->", color=C_RED, lw=1.4),
             bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=C_RED, alpha=0.95),

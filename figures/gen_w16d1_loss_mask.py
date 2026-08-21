@@ -10,8 +10,8 @@ NPROMPT = 8   # 前 8 个是 prompt，后 4 个是 response
 C_PROMPT = "#d9d9d9"
 C_RESP = "#8fd19e"
 
-fig, ax = blank_ax(figsize=(10, 4.6), xlim=(0, 14), ylim=(0, 6))
-ax.text(7, 5.7, "SFT 的损失掩码（loss mask）：只在回答部分计算损失",
+fig, ax = blank_ax(figsize=(10, 4.6), xlim=(0, 15.6), ylim=(0, 6))
+ax.text(7.8, 5.7, "SFT 的损失掩码（loss mask）：只在回答部分计算损失",
         fontsize=14, ha="center", weight="bold")
 
 TW, TH, GAP = 1.0, 0.95, 0.18
@@ -54,7 +54,7 @@ xsep = x0 + NPROMPT * (TW + GAP) - GAP / 2
 ax.plot([xsep, xsep], [y0 - 0.9, y0 + TH + 0.35], color="#999999", lw=1.4,
         ls="--", zorder=3)
 
-ax.text(7, 0.55, "loss = 只对 mask=1 的 token 求 −log p（模型不用学会复述问题）",
+ax.text(7.8, 0.55, "loss = 只对 mask=1 的 token 求 −log p（模型不用学会复述问题）",
         fontsize=11.5, ha="center", color="#333333",
         bbox=dict(boxstyle="round,pad=0.35", fc="#fffbe6", ec="#cccc88", alpha=0.95),
         zorder=6)

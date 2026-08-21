@@ -41,21 +41,17 @@ for i in range(4):
                 arrowprops=dict(arrowstyle="-|>", color="#555555", lw=2.0,
                                 mutation_scale=20), zorder=3)
 
-# 弧中点标签（沿径向外移，避免压线）
-mids = [(0, 1), (1, 0), (0, -1), (-1, 0)]
-labels = ["g0 →", "g1 →", "g2 →", "g3 →"]
-for i, ((dx, dy), lab) in enumerate(zip(mids, labels)):
-    xm, ym = R * dx, R * dy
-    ax.text(xm * 1.32, ym * 1.28, lab, ha="center", va="center", fontsize=10.5,
-            color="#555555",
-            bbox=dict(boxstyle="round,pad=0.22", fc="white", ec="none", alpha=0.9),
-            zorder=5)
+# 弧中点方向说明（放在环外 45° 空白处，不压节点框）
+ax.text(3.35, 3.3, "沿环顺时针\n传递梯度块", ha="center", va="center", fontsize=10,
+        color="#555555",
+        bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#cccccc", alpha=0.95),
+        zorder=5)
 
-# 中心说明
-ax.text(0, 0.35, "环形 All-Reduce", ha="center", va="center", fontsize=13,
+# 中心说明（窄行排版，避免碰到左右节点框）
+ax.text(0, 0.85, "环形 All-Reduce", ha="center", va="center", fontsize=13,
         fontweight="bold", color="#333333")
-ax.text(0, -0.55, "每个节点只和左右邻居通信\n2(N−1) 步后，人人拿到完整梯度之和",
-        ha="center", va="center", fontsize=10.5, color="#555555")
+ax.text(0, -0.55, "每个节点只和\n左右邻居通信，\n2(N−1) 步后人人\n拿到完整梯度之和",
+        ha="center", va="center", fontsize=10, color="#555555")
 
 # 底部补充
 ax.text(0, -5.1, "通信量与节点数无关（每步只传一个梯度块）——这是环形的优点",

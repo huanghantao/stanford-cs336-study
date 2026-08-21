@@ -16,11 +16,11 @@ arrow(ax, (5, 11.55), (5, 10.9), color="#555555")
 arrow(ax, (5, 9.75), (5, 9.1), color="#555555")
 
 # 循环子框
-loop = FancyBboxPatch((1.6, 3.3), 6.8, 4.1,
+loop = FancyBboxPatch((1.4, 3.3), 7.6, 4.1,
                       boxstyle="round,pad=0.1,rounding_size=0.2",
                       fc="#f6fbf2", ec=C_GREEN, lw=1.5, zorder=1)
 ax.add_patch(loop)
-ax.text(5, 7.05, "循环，直到词表达到目标大小", ha="center", fontsize=11,
+ax.text(3.3, 7.05, "循环，直到词表达到目标大小", ha="center", fontsize=11,
         color=C_GREEN, weight="bold")
 
 box(ax, (5, 6.0), 4.0, 0.95, "统计所有相邻 token 对的频率", fc="white", ec=C_GREEN)
@@ -31,10 +31,10 @@ arrow(ax, (5, 8.0), (5, 6.55), color="#555555")
 arrow(ax, (5, 5.5), (5, 5.4), color="#555555", lw=1.4)
 arrow(ax, (5, 4.4), (5, 4.3), color="#555555", lw=1.4)
 
-# 循环回边：右侧绕回
-arrow(ax, (7.1, 3.8), (7.1, 6.0), color=C_ORANGE, lw=1.8,
-      connectionstyle="arc3,rad=-0.45", label="下一轮",
-      label_offset=(1.05, 0), fontsize=11)
+# 循环回边：右侧绕回（保持在容器内）
+arrow(ax, (7.3, 3.8), (7.3, 6.0), color=C_ORANGE, lw=1.8,
+      connectionstyle="arc3,rad=-0.4", label="下一轮",
+      label_offset=(0.95, 0), fontsize=11)
 
 # 输出
 arrow(ax, (5, 3.25), (5, 2.35), color="#555555")
