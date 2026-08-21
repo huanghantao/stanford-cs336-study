@@ -2,7 +2,12 @@
 
 import math
 
+import pytest
 import torch
+
+# flash_attention.py 顶层 import triton；没有 triton 的环境（如无 GPU 的 Mac）整周跳过。
+# 课程的标准测试环境是 GPU 服务器（见 README：Mac 写代码，GPU 跑测试）。
+pytest.importorskip("triton")
 
 
 def _naive_attention(Q, K, V, causal=True):
