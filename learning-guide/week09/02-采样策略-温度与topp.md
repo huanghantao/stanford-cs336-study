@@ -164,7 +164,7 @@ def sample_token(probs: torch.Tensor, generator: torch.Generator | None = None) 
 
 ## 动手练习
 
-1. 实现 `llmlab/generation.py` 的 `softmax_with_temperature` / `top_p_filter` / `sample_token`，sync 后跑 `bash scripts/gpu_pytest.sh w09`——本周 9 个测试应该**全部变绿**（上一章的 3 个 + 本章的 6 个）。
+1. 实现 `llmlab/generation.py` 的 `softmax_with_temperature` / `top_p_filter` / `sample_token`，sync 后跑 `bash scripts/gpu_pytest.sh w09`——本周 7 个测试应该**全部变绿**（上一章的 3 个 + 本章的 4 个）。
 2. 纸笔题：`probs = [0.4, 0.3, 0.2, 0.1]`，`p = 0.75`。手算 `top_p_filter` 的输出（提示：先排序，再算"不含自己的累积"，和 0.75 比）。
 3. 思考题：温度调到 100，分布会变成什么样？温度 0.01 呢？这两种极端下，top-p 还有必要吗？
 
