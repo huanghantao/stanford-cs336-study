@@ -27,7 +27,7 @@
 | 章节 | 一句话内容 |
 |---|---|
 | [第 1 章：loss 曲线怎么读](./01-loss曲线怎么读.md) | train/val 曲线与过拟合迹象；lr 太大/太小/合适的三种曲线形态（图 w14d3） |
-| [第 2 章：超参扫描实战](./02-超参扫描实战.md) | 用 `scripts/train_lm.py` 扫 5 个学习率；记录对比；网格搜索的组合爆炸 |
+| [第 2 章：超参扫描实战](./02-超参扫描实战.md) | 用 `scripts/train_lm.py` 扫 4 个学习率；记录对比；网格搜索的组合爆炸 |
 | [第 3 章：IsoFLOP 分析](./03-IsoFLOP分析.md) | $C \approx 6ND$ 复习；U 形曲线（图 w14d2）；写 `compute_budget_flops` / `fit_isoflop_min` |
 | [第 4 章：幂律拟合与外推](./04-幂律拟合与外推.md) | 幂律取 log 变直线（接 matrix-intuition W7）；写 `fit_power_law` / `predict_power_law`（图 w14d1）；Chinchilla 最优 |
 

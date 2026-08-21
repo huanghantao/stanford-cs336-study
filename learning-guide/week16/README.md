@@ -51,6 +51,6 @@ cd /root/stanford-cs336-study && /root/miniconda3/bin/python scripts/sft_example
 
 > 💡 **你可能会问：本周不用训练大模型吗？我的 Mac 扛得住吗？**
 >
-> 本周的实验模型只有几十万参数，在 GPU 服务器上跑完全程（预训练 300 步 + SFT 200 步）也就一分钟上下。真正的门槛从来不在算力，而在思想——loss mask 这一招，和训练 Llama、Qwen 时用的是同一个。
+> 本周的实验模型只有十几万参数，在 GPU 服务器上跑完全程（预训练 300 步 + SFT 200 步）也就一分钟上下。真正的门槛从来不在算力，而在思想——loss mask 这一招，和训练 Llama、Qwen 时用的是同一个。
 
 准备好了吗？从 **[第 1 章：预训练 vs 微调](./01-预训练vs微调.md)** 开始。
